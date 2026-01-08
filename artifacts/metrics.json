@@ -1,0 +1,28 @@
+{
+  "classification": {
+    "model": "random_forest",
+    "accuracy": 0.5139732685297691,
+    "confusion_matrix": [
+      [
+        28,
+        34,
+        91
+      ],
+      [
+        9,
+        54,
+        218
+      ],
+      [
+        5,
+        43,
+        341
+      ]
+    ]
+  },
+  "regression": {
+    "model": "ridge",
+    "mae": 1.6236740640813774,
+    "rmse": 1.9741078573235358
+  }
+}

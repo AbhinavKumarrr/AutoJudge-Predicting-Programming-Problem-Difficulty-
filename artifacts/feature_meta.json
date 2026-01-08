@@ -1,0 +1,41 @@
+{
+  "numeric_feature_cols": [
+    "text_length",
+    "math_symbols_count",
+    "latex_markers",
+    "digit_count",
+    "kw_graph",
+    "kw_dp",
+    "kw_dynamic_programming",
+    "kw_greedy",
+    "kw_dfs",
+    "kw_bfs",
+    "kw_recursion",
+    "kw_binary_search",
+    "kw_bruteforce",
+    "kw_brute_force",
+    "kw_math",
+    "kw_combinatorics",
+    "kw_geometry",
+    "kw_segment_tree",
+    "kw_fenwick",
+    "kw_bitmask",
+    "kw_hash",
+    "kw_sort",
+    "kw_tree",
+    "kw_matrix",
+    "kw_string",
+    "kw_two_pointers",
+    "kw_sliding_window"
+  ],
+  "tfidf_max_features": 8000,
+  "tfidf_ngram": [
+    1,
+    2
+  ],
+  "label_map": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+  }
+}
